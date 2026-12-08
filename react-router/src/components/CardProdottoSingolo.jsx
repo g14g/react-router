@@ -7,10 +7,22 @@ function CardProdottoSingolo(props) {
         <>
             <div className="product-card-detail">
                 <div className="img-product">
-                    <img src={props.img} alt={props.title} />
+                    <img
+                        src={props.img}
+                        alt={props.title}
+                    />
                 </div>
                 <div className="product-detail">
-                    <h3 title={props.title}>{props.title}</h3>
+                    <span
+                        className="product-category"
+                        title={props.category}>
+                        {props.category}
+                    </span>
+                    <h3
+                        className="product-title"
+                        title={props.title}>
+                        {props.title}
+                    </h3>
                     <p className="product-description">{props.description}</p>
                     <p className="product-price">
                         {props.price}

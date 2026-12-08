@@ -55,7 +55,16 @@ function ProdottoSingolo() {
 
     return (
         <>
-            <CardProdottoSingolo key={productItem.id} id={productItem.id} link={`/prodotto/${productItem.id}`} img={productItem.image} title={productItem.title} description={productItem.description} price={productItem.price} />
+            <CardProdottoSingolo
+                key={productItem.id}
+                id={productItem.id}
+                link={`/prodotto/${productItem.id}`}
+                img={productItem.image}
+                category={productItem.category}
+                title={productItem.title}
+                description={productItem.description}
+                price={productItem.price}
+            />
             {/* {productItems.map((product) => {
                 return (
                     <a key={product.id} href="#">

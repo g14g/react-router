@@ -128,6 +128,7 @@ function ProdottiPageLista() {
                 id={product.id}
                 link={`/prodotto/${product.id}`}
                 img={product.image}
+                category={product.category}
                 title={product.title}
                 price={product.price}
             />
