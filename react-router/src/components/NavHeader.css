@@ -1,5 +1,4 @@
 nav#nav-header {
-
     /* margin-top: 3rem; */
 
     ul {
@@ -18,13 +17,27 @@ nav#nav-header {
                 color: rgba(255, 255, 255, 0.5);
                 text-decoration: none;
                 padding: 1rem;
+                background-color: transparent;
+                border: 1px solid transparent;
+                border-radius: 0.75rem;
+                border: 1px solid #323232;
+                transition:
+                    color 0.3s ease,
+                    border 0.3s ease;
+
+                &:hover:not(.active) {
+                    color: rgba(95, 255, 165, 0.5);
+                    border: 1px solid rgba(95, 255, 165, 0.5);
+                }
 
                 &.active {
                     /* color: var(--bg-color); */
-                    color: rgba(255, 255, 255, 0.5);
+                    /* color: rgba(255, 255, 255, 0.5); */
+                    color: #5fffa5;
                     /* background-color: #ffffff; */
                     background-color: #272727;
-                    border: 1px solid #323232;
+                    /* border: 1px solid #323232; */
+                    border: 1px solid #5fffa5;
                     border-radius: 0.75rem;
                 }
             }

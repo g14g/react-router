@@ -1,21 +1,19 @@
 import "./ProdottiPage.css";
-import NavHeader from "../components/NavHeader";
+import Header from "../components/Header";
 import ProdottiLista from "../components/ProdottiLista";
 
-function ProdottiPage() {
+function ProdottiPage(props) {
     return (
         <>
-            <div id="prodotti" className="page-flex">
+            {/* <div className="page-flex">
                 <div className="container">
-                    <header>
-                        <h1>Prodotti</h1>
-                        <NavHeader />
-                    </header>
+                    <Header title={props.title} />
                     <main>
                         <ProdottiLista />
                     </main>
                 </div>
-            </div>
+            </div> */}
+            <ProdottiLista />
         </>
     );
 }

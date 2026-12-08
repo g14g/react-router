@@ -6,7 +6,7 @@ function ProdottoSingoloPage() {
     const { id } = useParams();
     return (
         <>
-            <div id="prodotti" className="page-flex">
+            {/* <div className="page-flex">
                 <div className="container">
                     <header>
                         <h1>Prodotto con ID: {`${id}`}</h1>
@@ -16,7 +16,8 @@ function ProdottoSingoloPage() {
                         <ProdottoSingolo />
                     </main>
                 </div>
-            </div>
+            </div> */}
+            <ProdottoSingolo />
         </>
     );
 }
